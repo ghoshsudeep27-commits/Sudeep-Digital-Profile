@@ -248,7 +248,7 @@ def build(md_path):
     <div class="byline__img"></div>
     <div>
       <div class="byline__name">Sudeep Ghosh</div>
-      <div class="byline__role">Consultant Trainer &mdash; AI &amp; Human Skills</div>
+      <div class="byline__role">Corporate Trainer &mdash; AI &amp; Human Skills</div>
     </div>
   </div>
 </article>
