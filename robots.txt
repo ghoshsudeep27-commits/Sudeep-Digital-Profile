@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+# Keep the attendance QR image out of Google Images. The page stays indexable;
+# this only stops the code itself being surfaced in image search.
+Disallow: /images/attendance-qr.png
 
 Sitemap: https://humanskills.in/sitemap.xml
