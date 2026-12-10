@@ -68,11 +68,26 @@
   h1{font-size:46px;line-height:1.1;color:var(--bright);letter-spacing:-.5px;margin-bottom:16px}
   .lede{font-size:17px;line-height:1.6;color:var(--dim);max-width:46ch}
 
-  .steps{margin-top:28px;display:flex;flex-direction:column;gap:12px}
+  .steps{margin-top:28px;display:flex;flex-direction:column;gap:14px}
   .step{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--text)}
+  .step em{display:block;font-style:normal;font-size:13px;color:var(--dim);
+           margin-top:3px;line-height:1.5}
   .n{flex:0 0 24px;height:24px;border-radius:50%;background:var(--teal);color:#fff;
      font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;
      margin-top:1px}
+
+  .know{margin-top:26px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;
+        background:var(--surface)}
+  .know p{font-size:13.5px;line-height:1.6;color:var(--text)}
+  .know p + p{margin-top:12px}
+  .know em{display:block;font-style:normal;font-size:12.5px;color:var(--dim);
+           margin-top:4px;line-height:1.55}
+
+  .openbtn{display:inline-block;margin-top:18px;padding:12px 22px;border-radius:999px;
+           background:var(--teal);color:#fff;font-weight:600;font-size:14px;
+           text-decoration:none;letter-spacing:.2px}
+  .openbtn:hover{background:#0b5c5c}
+  .opennote{margin-top:9px;font-size:11.5px;color:var(--dim)}
 
   .card{background:var(--surface);border:1px solid var(--gold);border-radius:16px;
         padding:26px;text-align:center;
@@ -123,9 +138,16 @@
       phone asks — that is what confirms you are at the venue, not at home.</p>
 
     <div class="steps">
-      <div class="step"><span class="n">1</span><span>Open your phone camera and point it at the code.</span></div>
-      <div class="step"><span class="n">2</span><span>Tap the link that appears, then tap <b>Allow</b> for location.</span></div>
-      <div class="step"><span class="n">3</span><span>Fill in your details, enter the session code from the board, and submit.</span></div>
+      <div class="step"><span class="n">1</span><span>Open your phone camera and point it at the code.<em>अपने फ़ोन का कैमरा खोलें और उसे कोड की तरफ़ करें।</em></span></div>
+      <div class="step"><span class="n">2</span><span>Tap the link that appears, then tap <b>Allow</b> for location.<em>जो लिंक दिखाई दे, उस पर टैप करें, फिर लोकेशन के लिए Allow पर टैप करें।</em></span></div>
+      <div class="step"><span class="n">3</span><span>Fill in your details, enter the session code from the board, and submit.<em>अपनी जानकारी भरें, बोर्ड से सेशन कोड डालें और सबमिट करें।</em></span></div>
+    </div>
+
+    <div class="know">
+      <p><strong>Attendance is open during the session only.</strong> If it says the code isn't right,
+        check the board — or ask the trainer.<em>अटेंडेंस सिर्फ़ सेशन के दौरान ही खोली जा सकती है। अगर यह कहे कि कोड सही नहीं है, तो बोर्ड चेक करें, या ट्रेनर से पूछें।</em></p>
+      <p><strong>If the page won't open:</strong> if you see “Sorry, unable to open the file”, sign out
+        of any extra Google accounts, or open the link in a private window.<em>अगर आपको “Sorry, unable to open the file” दिखाई दे, तो किसी भी अतिरिक्त Google अकाउंट से साइन आउट करें, या लिंक को प्राइवेट विंडो में खोलें।</em></p>
     </div>
   </div>
 
@@ -133,6 +155,9 @@
     <img src="/images/attendance-qr.png" alt="QR code for marking training attendance" width="330" height="330">
     <div class="url">humanskills.in/attendance</div>
     <div class="note">No app needed · works in any phone browser</div>
+    <a class="openbtn" href="https://script.google.com/a/humanskills.in/macros/s/AKfycbzpHUCL30PvbgjKmfyGSuU5KJAIHfOpWvGeMhMFASAgXhUP_J4BigoVKcm9M4bBcg7L/exec"
+       rel="nofollow">Open the form →</a>
+    <div class="opennote">On this device? Tap above instead of scanning.</div>
   </div>
 </main>
 
