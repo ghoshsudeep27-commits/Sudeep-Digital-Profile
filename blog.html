@@ -1989,6 +1989,10 @@ html, body { overflow-x: clip; }
   .post-feature__art img, .post-card, .post-card__thumb img { transition: none; }
   .post-feature:hover .post-feature__art img, .post-card:hover .post-card__thumb img { transform: none; }
 }
+.post-card__thumb { position: relative; }
+.thumb-play { position: absolute; right: 10px; bottom: 10px; display: inline-flex; align-items: center; gap: 5px;
+  padding: 5px 9px; border-radius: 999px; background: rgba(10,14,26,.82); border: 1px solid rgba(56,200,200,.5);
+  color: #e4ecf5; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .9px; text-transform: uppercase; }
 </style>
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
@@ -2179,7 +2183,7 @@ html, body { overflow-x: clip; }
   <div class="post-grid">
 
       <article class="post-card" data-category="Human Skills">
-        <a href="blog/positive-gossiping.html" class="post-card__thumblink" style="display:block"><div class="post-card__thumb"><img src="images/blog/positive-gossiping.jpg" alt="Positive Gossiping - the 10-minute ritual that turns small talk into big learning" width="1600" height="800" loading="lazy" decoding="async"></div></a>
+        <a href="blog/positive-gossiping.html" class="post-card__thumblink" style="display:block"><div class="post-card__thumb"><img src="images/blog/positive-gossiping.jpg" alt="Positive Gossiping - the 10-minute ritual that turns small talk into big learning" width="1600" height="800" loading="lazy" decoding="async"><span class="thumb-play"><svg viewBox="0 0 24 24" width="11" height="11" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> Hindi video</span></div></a>
         <div class="post-card__tag">Human Skills</div>
         <h3 class="post-card__title"><a href="blog/positive-gossiping.html">Positive Gossiping - the 10-minute ritual that turns small talk into big learning</a></h3>
         <p class="post-card__ex">Three people, ten minutes, one rule - talk only about the people who lifted you up. 💬 A simple activity that builds listening, gratitude and trust.</p>
