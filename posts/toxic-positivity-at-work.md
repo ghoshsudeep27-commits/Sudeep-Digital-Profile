@@ -39,7 +39,7 @@ Each of these is a habit most of us have been taught. Each one makes the hard da
 
 **4. 🎈 Do not wait for the big occasions.** Happiness is not reserved for promotions and weddings. A favourite song, a call with a friend, an ordinary Tuesday — these carry more of it than the milestones do. Most days do not need to be special to be worth enjoying.
 
-**5. 🗣️ Admit the worry honestly.** When you are troubled, the reassurance that everything will be fine is often a way of ending the conversation. Name the worry. Act on what you can change. And do not blame yourself for what you cannot.
+**5. 🗣️ Admit the worry honestly.** When you are troubled, the reassurance that everything will be fine is often a way of ending the conversation. Name the worry. Act on what you can change. And do not blame yourself for what you cannot. If you want a structure for that, [the five questions every leader should ask themselves](../blog/five-leadership-questions-every-leader-should-ask.html) is a good place to start — the second one is entirely about noticing your own behaviour honestly.
 
 **6. 🕳️ You do not have to fill the emptiness.** Sometimes everything is fine and there is still a hollow feeling. The instinct is to fill it with work, plans, noise. Sitting with it and asking what you actually want is slower — and usually the only thing that works.
 
@@ -58,6 +58,8 @@ This is not a wellness poster. It is a set of conversational skills, and they ca
 I run these sessions as part of [soft skills training](soft-skills-training.html) for teams and as [mindfulness and attention work](mindfulness-meditation.html) for groups carrying sustained pressure. The behaviour change shows up fastest in two places: how quickly a team raises a problem, and how honestly a manager can say "I don't know yet."
 
 If you are carrying this on your own, the practical first step is smaller than it sounds: one conversation where you tell someone the true version instead of the polished one. 🙂
+
+If you are looking for something to run with a team, [Positive Gossiping](../blog/positive-gossiping.html) is the exercise I use most for this — ten minutes, three people, and a rule that changes the tone of a room faster than any wellness session.
 
 ## About Sudeep Ghosh
 
