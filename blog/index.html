@@ -1978,8 +1978,10 @@ html, body { overflow-x: clip; }
 .post-feature__art img { display: block; width: 100%; height: auto; transition: transform .55s cubic-bezier(.2,.8,.3,1); }
 .post-feature:hover .post-feature__art img { transform: scale(1.045); }
 .feature-play { position: absolute; right: 16px; bottom: 16px; display: inline-flex; align-items: center; gap: 8px;
-  padding: 8px 14px; border-radius: 999px; background: rgba(10,14,26,.82); border: 1px solid rgba(56,200,200,.55);
-  color: #e4ecf5; font-family: var(--font-mono); font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; }
+  padding: 8px 14px; border-radius: 999px; background: rgba(8,16,24,.92); border: 1px solid #c9a227;
+  color: #ffffff; font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: 1.2px;
+  text-transform: uppercase; box-shadow: 0 4px 14px rgba(0,0,0,.45); backdrop-filter: blur(2px); }
+.feature-play svg { color: #c9a227; }
 .post-card { transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease; }
 .post-card:hover { transform: translateY(-5px); box-shadow: 0 16px 38px rgba(0,0,0,.38); border-color: var(--border-bright); }
 .post-card__thumblink { display: block; }
@@ -2172,7 +2174,7 @@ html, body { overflow-x: clip; }
     <button type="button" class="chip" data-filter="Healthcare" aria-pressed="false">Healthcare</button><button type="button" class="chip" data-filter="Human Skills" aria-pressed="false">Human Skills</button>
   </div>
   <article class="post-feature" data-category="Human Skills">
-    <div class="post-feature__art"><a href="toxic-positivity-at-work.html" class="post-feature__artlink" aria-label="Read The pressure to be happy"><img src="../images/blog/toxic-positivity-at-work.jpg" alt="The pressure to be happy - why always-happy is the wrong goal" width="1600" height="800" loading="eager" decoding="async"></a></div>
+    <div class="post-feature__art"><a href="toxic-positivity-at-work.html" class="post-feature__artlink" aria-label="Read The pressure to be happy"><img src="../images/blog/toxic-positivity-at-work.jpg" alt="The pressure to be happy - why always-happy is the wrong goal" width="1600" height="800" loading="eager" decoding="async"><span class="feature-play"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3V4zm2 2v11a1 1 0 0 0 1 1h9V7a1 1 0 0 0-1-1H6z"/><path d="M8 8h6v1.6H8zM8 11h6v1.6H8z"/></svg> Hindi Comic</span></a></div>
     <div class="post-feature__body">
       <div class="post-feature__tag">Featured &middot; Human Skills</div>
       <span class="badge-mustread">Must read</span>
