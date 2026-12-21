@@ -2664,7 +2664,16 @@ if (typeof smoothScrollTo !== 'function') {
           x.disabled = true;
           if (x.getAttribute('data-guess') === ans) x.classList.add('right');
         });
-        if (b.getAttribute('data-guess') !== ans) b.classList.add('wrong'); else right++;
+        var correct = b.getAttribute('data-guess') === ans;
+        if (!correct) b.classList.add('wrong'); else right++;
+        if (window.gtag) {
+          window.gtag('event', 'human_or_ai_answer', {
+            question: answered,
+            guess: b.getAttribute('data-guess'),
+            correct: correct ? 'yes' : 'no',
+            page_slug: 'human-word-of-the-year-2026'
+          });
+        }
         q.querySelector('.hs-q__why').classList.add('show');
         var s = document.getElementById('hsScore');
         if (s) s.textContent = answered + ' of 3 answered · ' + right + ' correct';
@@ -2681,6 +2690,12 @@ if (typeof smoothScrollTo !== 'function') {
       p.setAttribute('aria-pressed', 'true');
       out.textContent = p.getAttribute('data-out');
       out.classList.add('show');
+      if (window.gtag) {
+        window.gtag('event', 'skill_pick', {
+          skill: p.textContent.trim(),
+          page_slug: 'human-word-of-the-year-2026'
+        });
+      }
     });
   });
 })();
