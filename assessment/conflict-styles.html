@@ -320,6 +320,14 @@
 
   function T(o) { return o[lang]; }
 
+  function joinList(arr, l) {
+    if (!arr.length) return "";
+    if (arr.length === 1) return arr[0];
+    var and = (l === "en" ? " and " : " और ");
+    if (arr.length === 2) return arr[0] + and + arr[1];
+    return arr.slice(0, -1).join(", ") + and + arr[arr.length - 1];
+  }
+
   /* ---------------- render questions ---------------- */
   function renderQuestions() {
     var html = "";
@@ -387,8 +395,8 @@
     var topNames = tops.map(function (r) { return r.style[lang]; });
     var topNamesOther = tops.map(function (r) { return lang === "en" ? r.style.hi : r.style.en; });
 
-    document.getElementById("topname").textContent = topNames.join(T(UI.and));
-    document.getElementById("topnamehi").textContent = topNamesOther.join(lang === "en" ? UI.and.hi : UI.and.en);
+    document.getElementById("topname").textContent = joinList(topNames, lang);
+    document.getElementById("topnamehi").textContent = joinList(topNamesOther, lang === "en" ? "hi" : "en");
     document.getElementById("topline").textContent = tied
       ? T(UI.tied).replace("{n}", topTotal)
       : T({ en: top.style.line, hi: top.style.lineHi });
