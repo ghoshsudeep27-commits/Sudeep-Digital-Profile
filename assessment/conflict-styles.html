@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conflict Styles Assessment | Human Skills by Sudeep Ghosh</title>
+<meta name="description" content="A free fifteen-statement conflict styles self-assessment. See the style you default to, the one you use least, and what each one costs. Nothing you answer leaves your device.">
+<link rel="canonical" href="https://humanskills.in/assessment/conflict-styles.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Human Skills by Sudeep Ghosh">
+<meta property="og:title" content="Conflict Styles Assessment | Human Skills by Sudeep Ghosh">
+<meta property="og:description" content="Fifteen statements, four points each. See the style you default to, and the one you use least.">
+<meta property="og:url" content="https://humanskills.in/assessment/conflict-styles.html">
+<meta property="og:image" content="https://humanskills.in/images/og-image-feedback.png">
+<meta property="og:image:alt" content="Conflict styles self-assessment — a free tool from Human Skills by Sudeep Ghosh">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Conflict Styles Assessment | Human Skills by Sudeep Ghosh">
+<meta name="twitter:description" content="Fifteen statements, four points each. See the style you default to, and the one you use least.">
+<meta name="twitter:image" content="https://humanskills.in/images/og-image-feedback.png">
+
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<!-- Google Analytics (GA4) is loaded by consent.js, and only after the visitor accepts -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+</script>
+<script src="/consent.js" defer></script>
+
+<style>
+  :root{
+    --bg:#f6f9fc; --surface:#ffffff; --line:rgba(16,42,67,.13);
+    --text:#24354d; --dim:#5b6b7f; --bright:#0d1520;
+    --teal:#0e7373; --teal-dark:#0b5c5c; --gold:rgba(212,167,58,.55);
+    --soft:#eef4f8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);min-height:100vh;
+       display:flex;flex-direction:column;
+       font-family:'Space Grotesk',system-ui,-apple-system,sans-serif}
+
+  /* ---- brand band ---- */
+  .band{background:#0a0e1a}
+  .band-in{max-width:1080px;margin:0 auto;padding:22px 28px;
+           display:flex;align-items:center;gap:18px}
+  .band img{width:64px;height:64px;display:block}
+  .brand{font-size:24px;font-weight:700;color:#f4f8ff;line-height:1.2}
+  .brand span{display:block;font-family:'JetBrains Mono',monospace;font-size:11px;
+              letter-spacing:.18em;color:#f7e8be;margin-top:4px;font-weight:500}
+
+  /* ---- layout ---- */
+  .wrap{max-width:860px;margin:0 auto;padding:52px 28px 44px;flex:1;width:100%}
+  .eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.2em;
+           color:var(--teal);font-weight:600;margin-bottom:14px}
+  h1{font-size:42px;line-height:1.12;color:var(--bright);letter-spacing:-.5px;margin-bottom:16px}
+  .lede{font-size:17px;line-height:1.6;color:var(--dim);max-width:56ch}
+
+  .lang{display:flex;gap:8px;margin-bottom:22px}
+  .lang button{font:600 12px/1 'JetBrains Mono',monospace;letter-spacing:.08em;
+        padding:8px 14px;border-radius:999px;border:1px solid var(--line);
+        background:var(--surface);color:var(--dim);cursor:pointer}
+  .lang button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+
+  .trust{margin-top:22px;padding:14px 18px;border:1px solid var(--line);border-radius:12px;
+         background:var(--surface);font-size:13.5px;line-height:1.6;color:var(--text)}
+  .trust strong{color:var(--bright)}
+
+  /* ---- progress ---- */
+  .bar{position:sticky;top:0;z-index:5;background:var(--bg);
+       padding:14px 0 10px;display:flex;align-items:center;gap:14px}
+  .bar__track{flex:1;height:6px;border-radius:99px;background:#dbe6ee;overflow:hidden}
+  .bar__fill{height:100%;width:0;background:var(--teal);border-radius:99px;
+             transition:width .25s ease}
+  .bar__n{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--dim);
+          white-space:nowrap}
+
+  /* ---- questions ---- */
+  .q{border:1px solid var(--line);border-radius:14px;background:var(--surface);
+     padding:18px 20px;margin:14px 0}
+  .q.missing{border-color:#c0563f}
+  .q__n{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--teal);
+        font-weight:600;letter-spacing:.1em}
+  .q__t{font-size:16px;line-height:1.5;margin:6px 0 14px;color:var(--bright)}
+  .opts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .opts label{position:relative;display:block}
+  .opts input{position:absolute;opacity:0;width:1px;height:1px}
+  .opts span{display:flex;flex-direction:column;align-items:center;gap:2px;
+      padding:9px 4px;border:1px solid var(--line);border-radius:10px;
+      font-size:13.5px;line-height:1.25;color:var(--text);cursor:pointer;text-align:center}
+  .opts span em{font-style:normal;font-size:11.5px;color:var(--dim)}
+  .opts input:checked + span{background:var(--teal);border-color:var(--teal);color:#fff}
+  .opts input:checked + span em{color:#d9efef}
+  .opts input:focus-visible + span{outline:2px solid var(--teal);outline-offset:2px}
+
+  .submit{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:26px 0 8px}
+  .btn{font:600 15px/1 'Space Grotesk',sans-serif;padding:14px 26px;border-radius:999px;
+       border:1px solid var(--teal);background:var(--teal);color:#fff;cursor:pointer}
+  .btn:hover{background:var(--teal-dark)}
+  .btn--ghost{background:var(--surface);color:var(--teal)}
+  .btn--ghost:hover{background:var(--soft)}
+  .hint{font-size:13px;color:var(--dim)}
+
+  /* ---- result ---- */
+  .result{display:none}
+  .result.on{display:block}
+  .form.hide{display:none}
+  .rhead{border:1px solid var(--gold);border-radius:16px;background:var(--surface);
+         padding:24px;box-shadow:0 1px 2px rgba(16,42,67,.06),0 14px 40px rgba(16,42,67,.07)}
+  .rhead .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;
+            color:var(--teal);font-weight:600}
+  .rhead h2{font-size:34px;line-height:1.15;color:var(--bright);margin:8px 0 4px}
+  .rhead .hi{font-size:20px;color:var(--dim)}
+  .rhead .line{font-size:16px;line-height:1.5;margin-top:10px}
+  .rhead .cost{font-size:14px;line-height:1.55;color:var(--dim);margin-top:8px}
+
+  .scores{margin-top:20px;display:flex;flex-direction:column;gap:12px}
+  .srow{display:grid;grid-template-columns:150px 1fr 44px;gap:14px;align-items:center}
+  .srow .nm{font-size:14.5px;font-weight:600;color:var(--bright)}
+  .srow .nm em{display:block;font-style:normal;font-weight:400;font-size:12px;color:var(--dim)}
+  .srow .tr{height:14px;border-radius:99px;background:#dbe6ee;overflow:hidden}
+  .srow .fl{height:100%;border-radius:99px;background:var(--teal)}
+  .srow .sc{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--dim);text-align:right}
+  .srow.top .fl{background:#0b5c5c}
+  .srow.top .nm{color:var(--teal)}
+
+  .note{margin-top:22px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;
+        background:var(--surface);font-size:13.5px;line-height:1.65;color:var(--text)}
+  .note p + p{margin-top:10px}
+  .note strong{color:var(--bright)}
+  .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+
+  .credit{margin-top:26px;font-size:12px;line-height:1.6;color:var(--dim)}
+
+  .foot{margin-top:auto;background:#0a0e1a;color:#8fa3b8;
+        font-family:'JetBrains Mono',monospace;font-size:11px;
+        text-align:center;padding:16px}
+  .foot a{color:#8fa3b8;text-decoration:none}
+  .foot a:hover{color:#38c8c8}
+
+  @media (max-width:640px){
+    .band-in{padding:16px 18px;gap:12px}
+    .band img{width:48px;height:48px}
+    .brand{font-size:18px}
+    .wrap{padding:30px 18px 32px}
+    h1{font-size:30px}
+    .opts{grid-template-columns:repeat(2,1fr)}
+    .srow{grid-template-columns:1fr 44px;grid-template-areas:"nm sc" "tr tr";gap:6px 10px}
+    .srow .nm{grid-area:nm} .srow .sc{grid-area:sc} .srow .tr{grid-area:tr}
+  }
+  @media print{
+    .band,.lang,.bar,.submit,.actions,.foot{display:none!important}
+    body{background:#fff}
+    .q,.note,.rhead{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<div class="band">
+  <div class="band-in">
+    <img src="/images/logo-badge.png" alt="Human Skills by Sudeep Ghosh" width="64" height="64">
+    <div class="brand">Human Skills by Sudeep Ghosh
+      <span>TRAINER &nbsp;·&nbsp; COACH</span></div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" id="lang-en" aria-pressed="true">ENGLISH</button>
+    <button type="button" id="lang-hi" aria-pressed="false">हिंदी</button>
+  </div>
+
+  <div class="eyebrow" data-en="CONFLICT STYLES ASSESSMENT" data-hi="विवाद शैली — स्व-मूल्यांकन">CONFLICT STYLES ASSESSMENT</div>
+  <h1 data-en="How do you handle disagreement?" data-hi="आप असहमति कैसे सँभालते हैं?">How do you handle disagreement?</h1>
+  <p class="lede" data-en="Fifteen statements, four points each — about three minutes. There are no right or wrong answers. The result shows the style you default to, and the one you rarely use."
+     data-hi="पंद्रह कथन, हर एक पर चार में से एक अंक — लगभग तीन मिनट। कोई सही या गलत जवाब नहीं है। नतीजा बताता है कि आप स्वाभाविक रूप से कौन सी शैली चुनते हैं, और कौन सी आप कम इस्तेमाल करते हैं।">Fifteen statements, four points each — about three minutes. There are no right or wrong answers. The result shows the style you default to, and the one you rarely use.</p>
+
+  <div class="trust" data-en="Your answers stay on this device. Scoring happens in your browser — nothing is stored, nothing is sent, and the page does not know who you are. This is a teaching tool, not a validated psychometric test."
+       data-hi="आपके जवाब इसी डिवाइस पर रहते हैं। अंक जोड़ना आपके ब्राउज़र में ही होता है — कुछ भी सेव नहीं होता, कहीं भेजा नहीं जाता, और पेज नहीं जानता कि आप कौन हैं। यह सिखाने का साधन है, कोई प्रमाणित मनोवैज्ञानिक परीक्षण नहीं।">Your answers stay on this device. Scoring happens in your browser — nothing is stored, nothing is sent, and the page does not know who you are. This is a teaching tool, not a validated psychometric test.</div>
+
+  <!-- ---------------- form ---------------- -->
+  <div class="form" id="form">
+    <div class="bar">
+      <div class="bar__track"><div class="bar__fill" id="barfill"></div></div>
+      <div class="bar__n" id="barn">0 / 15</div>
+    </div>
+    <div id="questions"></div>
+    <div class="submit">
+      <button type="button" class="btn" id="go">See my result →</button>
+      <span class="hint" id="hint"></span>
+    </div>
+  </div>
+
+  <!-- ---------------- result ---------------- -->
+  <div class="result" id="result">
+    <div class="rhead">
+      <div class="k" data-en="YOUR RESULT" data-hi="आपका परिणाम">YOUR RESULT</div>
+      <h2 id="topname"></h2>
+      <div class="hi" id="topnamehi"></div>
+      <p class="line" id="topline"></p>
+      <p class="cost" id="topcost"></p>
+    </div>
+
+    <div class="scores" id="scores"></div>
+
+    <div class="note">
+      <p id="least"></p>
+      <p data-en="No style is wrong. Each has a cost, and each is right somewhere — competing when a decision is urgent, collaborating when the answer needs both people, compromising when time is short, avoiding when the issue is small, accommodating when the relationship matters more than the point."
+         data-hi="कोई भी शैली ग़लत नहीं है। हर शैली की एक कीमत है और हर शैली कहीं सही बैठती है — जब फ़ैसला सचमुच ज़रूरी हो तो सामना करना, जब दोनों का जवाब चाहिए तो सहयोग, जब समय कम हो तो समझौता, जब मुद्दा छोटा हो तो बचना, और जब रिश्ता बात से बड़ा हो तो समायोजन।">No style is wrong. Each has a cost, and each is right somewhere — competing when a decision is urgent, collaborating when the answer needs both people, compromising when time is short, avoiding when the issue is small, accommodating when the relationship matters more than the point.</p>
+      <p data-en="Highest is the style you reach for first. Lowest is the one worth practising — pick one situation next week and try it there."
+         data-hi="सबसे ऊँचा अंक वह शैली है जिस पर आप पहले चले जाते हैं। सबसे नीचा वह, जिसे सीखने लायक है — अगले हफ़्ते कोई एक स्थिति चुनें और वहाँ उसे आज़माएँ।">Highest is the style you reach for first. Lowest is the one worth practising — pick one situation next week and try it there.</p>
+    </div>
+
+    <div class="actions">
+      <button type="button" class="btn btn--ghost" id="again" data-en="Take it again" data-hi="फिर से भरें">Take it again</button>
+      <button type="button" class="btn btn--ghost" id="print" data-en="Print / save as PDF" data-hi="प्रिंट करें / PDF में सेव करें">Print / save as PDF</button>
+    </div>
+  </div>
+
+  <p class="credit" data-en="Assessment adapted from Reginald (Reg) Adkins, Ph.D., Elemental Truths. Style descriptions after Thomas and Kilmann (1974). Free to use for your own reflection — please credit."
+     data-hi="मूल्यांकन Reginald (Reg) Adkins, Ph.D., Elemental Truths से अनुकूलित। शैलियों का विवरण Thomas और Kilmann (1974) पर आधारित। अपने चिंतन के लिए मुफ़्त — कृपया श्रेय दें।">Assessment adapted from Reginald (Reg) Adkins, Ph.D., Elemental Truths. Style descriptions after Thomas and Kilmann (1974). Free to use for your own reflection — please credit.</p>
+</main>
+
+<div class="foot">
+  <a href="https://humanskills.in/">humanskills.in</a> &nbsp;·&nbsp;
+  <a href="mailto:info@humanskills.in">info@humanskills.in</a> &nbsp;·&nbsp;
+  <a href="mailto:training@humanskills.in">training@humanskills.in</a>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------------- content ---------------- */
+  var QUESTIONS = [
+    { en: "I discuss issues with others to try to find solutions that meet everyone's needs.",
+      hi: "मुद्दों पर दूसरों से चर्चा करना, ताकि ऐसा समाधान निकले जो सबकी ज़रूरतें पूरी करे।" },
+    { en: "I try to negotiate and use a give-and-take approach to problem situations.",
+      hi: "मोल-भाव करना और लेन-देन का तरीका अपनाना।" },
+    { en: "I try to meet the expectations of others.",
+      hi: "दूसरों की अपेक्षाएँ पूरी करने की कोशिश करना।" },
+    { en: "I would argue my case and insist on the advantages of my point of view.",
+      hi: "अपनी बात पर अड़ना और अपने नज़रिए के फ़ायदे बताना।" },
+    { en: "When there is a disagreement, I gather as much information as I can and keep the lines of communication open.",
+      hi: "असहमति होने पर ज़्यादा से ज़्यादा जानकारी जुटाना और संवाद खुला रखना।" },
+    { en: "When I find myself in an argument, I usually say very little and try to leave as soon as possible.",
+      hi: "बहस में फँसने पर कम बोलना और जल्दी वहाँ से निकल जाना।" },
+    { en: "I try to see conflicts from both sides. What do I need? What does the other person need? What are the issues involved?",
+      hi: "विवाद को दोनों पक्षों से देखना — मुझे क्या चाहिए, दूसरे को क्या चाहिए, मुद्दे क्या हैं।" },
+    { en: "I prefer to compromise when solving problems and just move on.",
+      hi: "समस्या सुलझाने में समझौता करके आगे बढ़ जाना।" },
+    { en: "I find conflicts exhilarating; I enjoy the battle of wits that usually follows.",
+      hi: "विवाद मुझे रोमांचक लगते हैं; दिमाग़ी टक्कर का मज़ा आता है।" },
+    { en: "Being in a disagreement with other people makes me feel uncomfortable and anxious.",
+      hi: "किसी से असहमति होने पर असहज और बेचैन महसूस होना।" },
+    { en: "I try to meet the wishes of my friends and family.",
+      hi: "अपने मित्रों और परिवार की इच्छाएँ पूरी करने की कोशिश करना।" },
+    { en: "I can figure out what needs to be done and I am usually right.",
+      hi: "यह समझ लेना कि क्या करना है — और आमतौर पर सही होना।" },
+    { en: "To break deadlocks, I would meet people halfway.",
+      hi: "गतिरोध तोड़ने के लिए आधे रास्ते पर मिलना।" },
+    { en: "I may not get what I want but it's a small price to pay for keeping the peace.",
+      hi: "अपनी इच्छा न मिलने पर भी शांति बनाए रखना छोटी कीमत है।" },
+    { en: "I avoid hard feelings by keeping my disagreements with others to myself.",
+      hi: "कड़वाहट से बचने के लिए अपनी असहमति अपने तक रखना।" }
+  ];
+
+  var STYLES = [
+    { key: "competing", en: "Competing", hi: "सामना करना", items: [4, 9, 12],
+      line: "My goal, whatever it costs", lineHi: "मेरा लक्ष्य, कीमत चाहे जो हो",
+      cost: "You win the point, and lose the relationship", costHi: "आप बात जीत जाते हैं और रिश्ता खो देते हैं" },
+    { key: "collaborating", en: "Collaborating", hi: "सहयोग", items: [1, 5, 7],
+      line: "Both goals, and the relationship", lineHi: "दोनों के लक्ष्य और रिश्ता",
+      cost: "Slower, but the decision holds", costHi: "धीमा है, लेकिन निर्णय टिकाऊ होता है" },
+    { key: "compromising", en: "Compromising", hi: "समझौता", items: [2, 8, 13],
+      line: "Half of each, for a deal", lineHi: "दोनों से आधा-आधा",
+      cost: "Nobody gets what they came for", costHi: "किसी को वह नहीं मिलता जिसके लिए वे आए थे" },
+    { key: "avoiding", en: "Avoiding", hi: "बचना", items: [6, 10, 15],
+      line: "Neither goal, nor the relationship", lineHi: "न लक्ष्य, न रिश्ता",
+      cost: "The problem returns, usually larger", costHi: "समस्या वापस आती है, आमतौर पर और बड़ी होकर" },
+    { key: "accommodating", en: "Accommodating", hi: "समायोजन", items: [3, 11, 14],
+      line: "The relationship, at the cost of my goal", lineHi: "रिश्ता, अपने लक्ष्य की कीमत पर",
+      cost: "You stop contributing, and resent it", costHi: "आप योगदान देना बंद कर देते हैं, और इसका बुरा मानते हैं" }
+  ];
+
+  var SCALE = [
+    { n: 1, en: "Rarely", hi: "कभी-कभार" },
+    { n: 2, en: "Sometimes", hi: "कभी-कभी" },
+    { n: 3, en: "Often", hi: "अक्सर" },
+    { n: 4, en: "Always", hi: "हमेशा" }
+  ];
+
+  var UI = {
+    missing: { en: "Answer all fifteen before submitting.", hi: "सबमिट करने से पहले पंद्रहों के जवाब दें।" },
+    left: { en: " left", hi: " बाकी" },
+    least: { en: "You use this least: ", hi: "इसका आप सबसे कम उपयोग करते हैं: " },
+    leasts: { en: "You use these least: ", hi: "इनका आप सबसे कम उपयोग करते हैं: " },
+    tied: { en: "Tied at {n} of 12 — both are your defaults.", hi: "दोनों 12 में से {n} पर — दोनों आपकी स्वाभाविक शैलियाँ हैं।" },
+    and: { en: " and ", hi: " और " }
+  };
+
+  var lang = "en";
+  var answers = {};   /* question number -> 1..4, memory only */
+
+  var formEl = document.getElementById("form");
+  var resultEl = document.getElementById("result");
+  var qWrap = document.getElementById("questions");
+  var barFill = document.getElementById("barfill");
+  var barN = document.getElementById("barn");
+  var hint = document.getElementById("hint");
+
+  function T(o) { return o[lang]; }
+
+  /* ---------------- render questions ---------------- */
+  function renderQuestions() {
+    var html = "";
+    for (var i = 0; i < QUESTIONS.length; i++) {
+      var n = i + 1;
+      html += '<div class="q" id="q' + n + '">' +
+        '<div class="q__n">' + (n < 10 ? "0" + n : n) + '</div>' +
+        '<div class="q__t">' + T(QUESTIONS[i]) + '</div>' +
+        '<div class="opts" role="radiogroup" aria-label="' + (n) + '">';
+      for (var s = 0; s < SCALE.length; s++) {
+        var o = SCALE[s];
+        html += '<label><input type="radio" name="q' + n + '" value="' + o.n + '"' +
+          (answers[n] === o.n ? " checked" : "") + '>' +
+          '<span>' + T(o) + '<em>' + o.n + '</em></span></label>';
+      }
+      html += '</div></div>';
+    }
+    qWrap.innerHTML = html;
+    updateBar();
+  }
+
+  /* ---------------- progress ---------------- */
+  function answered() {
+    var c = 0;
+    for (var k in answers) { if (answers[k]) c++; }
+    return c;
+  }
+  function updateBar() {
+    var c = answered();
+    barFill.style.width = (c / QUESTIONS.length * 100) + "%";
+    barN.textContent = c + " / " + QUESTIONS.length;
+  }
+
+  qWrap.addEventListener("change", function (e) {
+    var el = e.target;
+    if (el && el.type === "radio") {
+      var n = parseInt(el.name.slice(1), 10);
+      answers[n] = parseInt(el.value, 10);
+      var box = document.getElementById("q" + n);
+      if (box) box.classList.remove("missing");
+      updateBar();
+      hint.textContent = "";
+    }
+  });
+
+  /* ---------------- scoring ---------------- */
+  function score() {
+    var out = [];
+    for (var i = 0; i < STYLES.length; i++) {
+      var st = STYLES[i], total = 0;
+      for (var j = 0; j < st.items.length; j++) total += (answers[st.items[j]] || 0);
+      out.push({ style: st, total: total });
+    }
+    out.sort(function (a, b) { return b.total - a.total; });
+    return out;
+  }
+
+  function showResult() {
+    var rows = score();
+    var topTotal = rows[0].total;
+    var tops = rows.filter(function (r) { return r.total === topTotal; });
+    var tied = tops.length > 1;
+    var top = rows[0];
+
+    var topNames = tops.map(function (r) { return r.style[lang]; });
+    var topNamesOther = tops.map(function (r) { return lang === "en" ? r.style.hi : r.style.en; });
+
+    document.getElementById("topname").textContent = topNames.join(T(UI.and));
+    document.getElementById("topnamehi").textContent = topNamesOther.join(lang === "en" ? UI.and.hi : UI.and.en);
+    document.getElementById("topline").textContent = tied
+      ? T(UI.tied).replace("{n}", topTotal)
+      : T({ en: top.style.line, hi: top.style.lineHi });
+    document.getElementById("topcost").textContent = tied
+      ? ""
+      : (lang === "en" ? "What it costs: " : "कीमत: ") + T({ en: top.style.cost, hi: top.style.costHi });
+
+    var sc = document.getElementById("scores");
+    var html = "";
+    for (var i = 0; i < rows.length; i++) {
+      var r = rows[i];
+      html += '<div class="srow' + (i === 0 ? " top" : "") + '">' +
+        '<div class="nm">' + r.style[lang] + '<em>' + (lang === "en" ? r.style.hi : r.style.en) + '</em></div>' +
+        '<div class="tr"><div class="fl" style="width:' + (r.total / 12 * 100) + '%"></div></div>' +
+        '<div class="sc">' + r.total + '/12</div></div>';
+    }
+    sc.innerHTML = html;
+
+    var lowTotal = rows[rows.length - 1].total;
+    var lows = rows.filter(function (r) { return r.total === lowTotal; });
+    var low = rows[rows.length - 1];
+    document.getElementById("least").textContent = lows.length > 1
+      ? T(UI.leasts) + lows.map(function (r) { return r.style[lang]; }).join(", ") + "."
+      : T(UI.least) + low.style[lang] + " — " + T({ en: low.style.cost, hi: low.style.costHi }) + ".";
+
+    formEl.classList.add("hide");
+    resultEl.classList.add("on");
+    resultEl.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  /* ---------------- submit ---------------- */
+  document.getElementById("go").addEventListener("click", function () {
+    var missing = [];
+    for (var i = 1; i <= QUESTIONS.length; i++) if (!answers[i]) missing.push(i);
+
+    if (missing.length) {
+      for (var j = 0; j < missing.length; j++) {
+        var box = document.getElementById("q" + missing[j]);
+        if (box) box.classList.add("missing");
+      }
+      hint.textContent = T(UI.missing) + " (" + missing.length + T(UI.left) + ")";
+      var first = document.getElementById("q" + missing[0]);
+      if (first) first.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+    showResult();
+  });
+
+  /* ---------------- again / print ---------------- */
+  document.getElementById("again").addEventListener("click", function () {
+    answers = {};
+    renderQuestions();
+    resultEl.classList.remove("on");
+    formEl.classList.remove("hide");
+    hint.textContent = "";
+    formEl.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  document.getElementById("print").addEventListener("click", function () { window.print(); });
+
+  /* ---------------- language ---------------- */
+  function setLang(l) {
+    lang = l;
+    document.documentElement.lang = (l === "en" ? "en" : "hi");
+    document.getElementById("lang-en").setAttribute("aria-pressed", l === "en" ? "true" : "false");
+    document.getElementById("lang-hi").setAttribute("aria-pressed", l === "hi" ? "true" : "false");
+
+    var els = document.querySelectorAll("[data-en]");
+    for (var i = 0; i < els.length; i++) els[i].textContent = els[i].getAttribute("data-" + l);
+
+    renderQuestions();
+    if (resultEl.classList.contains("on")) showResult();
+  }
+
+  document.getElementById("lang-en").addEventListener("click", function () { setLang("en"); });
+  document.getElementById("lang-hi").addEventListener("click", function () { setLang("hi"); });
+
+  renderQuestions();
+})();
+</script>
+</body>
+</html>
