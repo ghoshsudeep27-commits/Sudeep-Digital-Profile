@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assessments | Human Skills by Sudeep Ghosh</title>
+<meta name="description" content="Free self-assessments for the skills that show up at work — conflict styles now, more coming. Each takes about three minutes and nothing you answer leaves your device.">
+<link rel="canonical" href="https://humanskills.in/assessment/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Human Skills by Sudeep Ghosh">
+<meta property="og:title" content="Assessments | Human Skills by Sudeep Ghosh">
+<meta property="og:description" content="Free self-assessments for the skills that show up at work. Conflict styles now, more coming.">
+<meta property="og:url" content="https://humanskills.in/assessment/">
+<meta property="og:image" content="https://humanskills.in/images/og-assessment.jpg?v=1">
+<meta property="og:image:secure_url" content="https://humanskills.in/images/og-assessment.jpg?v=1">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Assessments — Human Skills by Sudeep Ghosh">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Assessments | Human Skills by Sudeep Ghosh">
+<meta name="twitter:description" content="Free self-assessments for the skills that show up at work.">
+<meta name="twitter:image" content="https://humanskills.in/images/og-assessment.jpg?v=1">
+<meta name="twitter:image:alt" content="Assessments — Human Skills by Sudeep Ghosh">
+
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<!-- Google Analytics (GA4) is loaded by consent.js, and only after the visitor accepts -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+</script>
+<script src="/consent.js" defer></script>
+
+<style>
+  :root{
+    --bg:#f6f9fc; --surface:#ffffff; --line:rgba(16,42,67,.13);
+    --text:#24354d; --dim:#5b6b7f; --bright:#0d1520;
+    --teal:#0e7373; --gold:rgba(212,167,58,.55);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);min-height:100vh;
+       display:flex;flex-direction:column;
+       font-family:'Space Grotesk',system-ui,-apple-system,sans-serif}
+
+  /* ---- brand band ---- */
+  .band{background:#0a0e1a}
+  .band-in{max-width:1080px;margin:0 auto;padding:22px 28px;
+           display:flex;align-items:center;gap:18px}
+  .band img{width:64px;height:64px;display:block}
+  .brand{font-size:24px;font-weight:700;color:#f4f8ff;line-height:1.2}
+  .brand span{display:block;font-family:'JetBrains Mono',monospace;font-size:11px;
+              letter-spacing:.18em;color:#f7e8be;margin-top:4px;font-weight:500}
+
+  .wrap{max-width:1080px;margin:0 auto;padding:52px 28px 44px;flex:1;width:100%}
+
+  .eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.2em;
+           color:var(--teal);font-weight:600;margin-bottom:14px}
+  h1{font-size:42px;line-height:1.12;color:var(--bright);letter-spacing:-.5px;margin-bottom:14px}
+  .lede{font-size:17px;line-height:1.6;color:var(--dim);max-width:58ch}
+
+  /* ---- cards, same as the tools row on free-resources ---- */
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin:34px 0 10px}
+  .card{
+    position:relative;display:flex;flex-direction:column;text-decoration:none;
+    padding:22px 24px 20px;border-radius:14px;border:1px solid var(--line);
+    background:var(--surface);overflow:hidden;
+    transition:transform .22s cubic-bezier(.2,.7,.3,1),border-color .22s ease,box-shadow .22s ease;
+  }
+  .card::before{
+    content:'';position:absolute;left:0;right:0;top:0;height:3px;
+    background:var(--teal);opacity:.9;transform:scaleX(0);transform-origin:left;
+    transition:transform .28s cubic-bezier(.2,.7,.3,1);
+  }
+  .card:hover{transform:translateY(-4px);border-color:var(--teal);
+    box-shadow:0 12px 28px rgba(13,21,32,.12)}
+  .card:hover::before{transform:scaleX(1)}
+  .card__icon{
+    display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;
+    border-radius:10px;margin-bottom:14px;color:var(--teal);
+    background:rgba(14,115,115,.10);transition:transform .22s ease;
+  }
+  .card__icon svg{width:19px;height:19px}
+  .card:hover .card__icon{transform:translateY(-2px) scale(1.04)}
+  .card__kicker{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1.8px;
+                text-transform:uppercase;color:var(--teal)}
+  .card__title{display:block;margin:8px 0 8px;font-size:19px;font-weight:600;
+               color:var(--bright);letter-spacing:-.2px}
+  .card__text{display:block;font-size:14px;line-height:1.6;color:var(--dim)}
+  .card__row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px}
+  .card__cta{display:inline-flex;align-items:center;gap:7px;color:#fff;font-family:'JetBrains Mono',monospace;
+    font-size:11px;letter-spacing:1.2px;text-transform:uppercase;padding:10px 16px;border-radius:999px;
+    background:var(--teal);transition:transform .22s ease,box-shadow .22s ease}
+  .card:hover .card__cta{transform:translateX(2px);box-shadow:0 6px 16px rgba(13,21,32,.22)}
+  .card__free{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1.3px;
+              text-transform:uppercase;color:var(--dim);opacity:.85}
+
+  .note{margin-top:26px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;
+        background:var(--surface);font-size:13.5px;line-height:1.65;color:var(--text)}
+  .note strong{color:var(--bright)}
+
+  .foot{margin-top:auto;background:#0a0e1a;color:#8fa3b8;
+        font-family:'JetBrains Mono',monospace;font-size:11px;
+        text-align:center;padding:16px}
+  .foot a{color:#8fa3b8;text-decoration:none}
+  .foot a:hover{color:#38c8c8}
+
+  @media (max-width:640px){
+    .band-in{padding:16px 18px;gap:12px}
+    .band img{width:48px;height:48px}
+    .brand{font-size:18px}
+    .wrap{padding:30px 18px 32px}
+    h1{font-size:30px}
+  }
+</style>
+</head>
+<body>
+
+<div class="band">
+  <div class="band-in">
+    <img src="/images/logo-badge.png" alt="Human Skills by Sudeep Ghosh" width="64" height="64">
+    <div class="brand">Human Skills by Sudeep Ghosh
+      <span>TRAINER &nbsp;·&nbsp; COACH</span></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="eyebrow">ASSESSMENTS</div>
+  <h1>Self-assessments</h1>
+  <p class="lede">Short self-assessments for the skills that show up at work every day. Each takes about
+    three minutes, scores in your browser, and nothing you answer leaves your device.</p>
+
+  <div class="cards">
+    <a class="card" href="conflict-styles.html">
+      <span class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+      <span class="card__kicker">People skill</span>
+      <span class="card__title">Conflict styles assessment</span>
+      <span class="card__text">Fifteen statements, four points each. See the style you default to, the one you use least, and what each one costs.</span>
+      <span class="card__row">
+        <span class="card__cta">Open the assessment &rarr;</span>
+        <span class="card__free">Free &middot; no signup</span>
+      </span>
+    </a>
+  </div>
+
+  <div class="note">
+    <p><strong>More are on the way.</strong> Each assessment lives on its own page and takes a few
+      minutes — pick the one you need and open it.</p>
+  </div>
+</main>
+
+<div class="foot">
+  <a href="https://humanskills.in/">humanskills.in</a> &nbsp;·&nbsp;
+  <a href="mailto:info@humanskills.in">info@humanskills.in</a> &nbsp;·&nbsp;
+  <a href="mailto:training@humanskills.in">training@humanskills.in</a>
+</div>
+
+</body>
+</html>
